@@ -43,9 +43,8 @@ example
 /android
 
 # Environment variables
-.env
-.env.*
 !.env.example
 
 # Locally stored incident evidence
 backend/uploads/
+config.bat
