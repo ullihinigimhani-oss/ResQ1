@@ -33,6 +33,7 @@
     "react-native-safe-area-context": "~5.7.0",
     "react-native-screens": "~4.26.0",
     "react-native-web": "~0.21.0",
+    "react-native-webview": "13.16.1",
     "react-native-worklets": "0.10.1"
   },
   "devDependencies": {
@@ -42,7 +43,7 @@
     "typescript": "~6.0.3"
   },
   "scripts": {
-    "start": "expo start --max-workers 1 --go",
+    "start": "node init && expo start --max-workers 1 --go",
     "reset-project": "node ./scripts/reset-project.js",
     "android": "expo run:android",
     "ios": "expo run:ios",
